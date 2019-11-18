@@ -6,8 +6,10 @@ Below I write an unformatted list, in the future I structure it
 
 (I've got over 1,000 sites in my Google Chrome bookmarks)
 
-blog.cleancoder.com
+<https://blog.cleancoder.com/>
 
-duolingo.com
+<https://duolingo.com/>
 
-deepl.com/translator
+<https://deepl.com/translator/>
+
+<https://brave.com/>
