@@ -15,3 +15,8 @@ The language learning application that I am closely following has more than 300 
 <https://brave.com/> - Browser from the creator of JS
 ***
 <https://www.keka.io/> - Archiver for mac
+***
+<https://hub.docker.com/> - Docker hub for docker images
+***
+<https://aerokube.com/selenoid/latest/> <https://github.com/aerokube/selenoid/>
+Selenoid is a powerful Go implementation of original Selenium hub code. It is using Docker to launch browsers. 
