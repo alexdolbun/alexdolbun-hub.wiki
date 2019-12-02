@@ -1,0 +1,1 @@
+Удаленная отладка через хром https://developers.google.com/web/tools/chrome-devtools/remote-debugging/
