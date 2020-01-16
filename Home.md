@@ -1,4 +1,4 @@
-# Welcome to the alexdolbun.github.io and alexdolbun.com wiki!
+# Welcome to the Aleksey Dolgih wiki!
 
 Я создаю систему менеджмента требований к своим задачам и работе которую выполняю, если говорить точнее то  я создаю формальную систему на свой лад.
 
