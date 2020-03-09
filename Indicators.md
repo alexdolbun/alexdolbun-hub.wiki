@@ -1,0 +1,1 @@
+https://kof.ethz.ch/en/forecasts-and-indicators/indicators.html
