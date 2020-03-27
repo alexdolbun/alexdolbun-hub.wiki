@@ -1,8 +1,21 @@
-# Welcome to the Aleksey Dolgih wiki!
+# Welcome friends! ❤️ It is [my](https://alexdolbun.com) ✌🏿wiki or requirement management system (as you wish)
 
-Я создаю систему менеджмента требований к своим задачам и работе которую выполняю, если говорить точнее то  я создаю формальную систему на свой лад.
-
-I create a system of management requirements to my tasks and work which I perform, to be more specific, I create a formal system in my own way.
+* Создаю систему менеджмента требований к своим задачам и работе которую выполняю. 
+* Cоздаю формальную систему на свой лад.
 
 ***
-In progress
+
+* I'm create the system of management requirements to my tasks and work which I perform to be more specific.
+* I'm try to create the formal system in my own way.
+
+***
+
+**In progress...**
+
+***
+
+**Please** send me your wishes here: 
+* alexdolbun@icloud.com 
+* +79528485427
+* https://www.facebook.com/alexdolbun
+* https://www.linkedin.com/in/alexdolbun/
